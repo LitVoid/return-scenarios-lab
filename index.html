@@ -8,8 +8,8 @@
 <article class="card a"><h3>稳健型</h3><strong>4.2% 固定年息 ＋ 20% 分成</strong><p>固定利息最高，盈利分得较少。</p></article>
 <article class="card b"><h3>均衡型</h3><strong>3.5% 固定年息 ＋ 30% 分成</strong><p>固定利息和盈利分成各留一点。</p></article>
 <article class="card c"><h3>进取型</h3><strong>2% 固定年息 ＋ 40% 分成</strong><p>少拿固定利息，换更高的分成比例。</p></article></div></section>
-<section class="box" aria-labelledby="plot"><h2 id="plot">先分别看：三档回报怎么比？</h2><p class="muted">前两张总览分别看朋友和你，各有三条方案曲线。下面三张按档位对照双方。一个滑块联动全部五张图。</p><div class="controls"><div class="current"><label for="scenario">模拟组合净回报率</label><output id="selected" for="scenario">+10%</output></div><input type="range" id="scenario" min="-10" max="20" step="1" value="10"><div class="results" id="results" aria-live="polite"></div><p class="muted">以 ¥10,000 为例，朋友金额是利息＋分成，你的金额是扣款后净赚或净亏。两边都不含本金。</p></div>
-<div class="legend"><span class="a"><i class="key"></i>稳健型</span><span class="b"><i class="key"></i>均衡型</span><span class="c"><i class="key"></i>进取型</span></div><div class="chart-list overview-list"><article class="chart-panel" aria-labelledby="overview-friend-label"><h3 id="overview-friend-label">朋友的回报率｜三档对比</h3><p class="axis left">朋友的回报率</p><svg id="overview-friend" role="img" aria-label="朋友的回报率｜三档对比" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="overview-notes"></div></article><article class="chart-panel" aria-labelledby="overview-own-label"><h3 id="overview-own-label">你的净收益率｜三档对比</h3><p class="axis left">你的净收益率（按借款本金计）</p><svg id="overview-own" role="img" aria-label="你的净收益率｜三档对比" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="overview-notes"></div></article></div><h2 id="per-plan">每一档，双方分别赚多少？</h2><p class="muted">三档各一张图。每张图放在一起看：朋友收到的利息和分成，以及你扣掉这笔借款成本后净赚或净亏多少。三张图的刻度相同，用上方滑块可切换情景。</p><div class="legend"><span class="friend"><i class="key"></i>朋友的回报率</span><span class="own"><i class="key"></i>你的净收益率</span></div><p class="muted">五张收益图和滑块统一为 −10% 到 +20%。空心圆是你的净收益打平点，紫色菱形是两人的收益率相同点。</p><div class="chart-list" id="chart-list">
+<section class="box" aria-labelledby="plot"><h2 id="plot">先分别看：三档回报怎么比？</h2><p class="muted">前两张总览分别看朋友和你，各有三条方案曲线。下面三张按档位对照双方。一个滑块联动全部五张图。</p><div class="controls"><div class="current"><label for="scenario">模拟组合净回报率</label><output id="selected" for="scenario">+10%</output></div><input type="range" id="scenario" min="-10" max="30" step="1" value="10"><div class="results" id="results" aria-live="polite"></div><p class="muted">以 ¥10,000 为例，朋友金额是利息＋分成，你的金额是扣款后净赚或净亏。两边都不含本金。</p></div>
+<div class="legend"><span class="a"><i class="key"></i>稳健型</span><span class="b"><i class="key"></i>均衡型</span><span class="c"><i class="key"></i>进取型</span></div><div class="chart-list overview-list"><article class="chart-panel" aria-labelledby="overview-friend-label"><h3 id="overview-friend-label">朋友的回报率｜三档对比</h3><p class="axis left">朋友的回报率</p><svg id="overview-friend" role="img" aria-label="朋友的回报率｜三档对比" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="overview-notes"></div></article><article class="chart-panel" aria-labelledby="overview-own-label"><h3 id="overview-own-label">你的净收益率｜三档对比</h3><p class="axis left">你的净收益率（按借款本金计）</p><svg id="overview-own" role="img" aria-label="你的净收益率｜三档对比" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="overview-notes"></div></article></div><h2 id="per-plan">每一档，双方分别赚多少？</h2><p class="muted">三档各一张图。每张图放在一起看：朋友收到的利息和分成，以及你扣掉这笔借款成本后净赚或净亏多少。三张图的刻度相同，用上方滑块可切换情景。</p><div class="legend"><span class="friend"><i class="key"></i>朋友的回报率</span><span class="own"><i class="key"></i>你的净收益率</span></div><p class="muted">五张收益图和滑块统一为 −10% 到 +30%。空心圆是你的净收益打平点，紫色菱形是两人的收益率相同点。</p><div class="chart-list" id="chart-list">
 <article class="chart-panel" aria-labelledby="plan-a"><h3 id="plan-a">稳健型</h3><p class="axis left">双方收益率（按借款本金计）</p><svg id="chart-a" role="img" aria-label="双方收益率" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="payout-points"></div></article>
 <article class="chart-panel" aria-labelledby="plan-b"><h3 id="plan-b">均衡型</h3><p class="axis left">双方收益率（按借款本金计）</p><svg id="chart-b" role="img" aria-label="双方收益率" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="payout-points"></div></article>
 <article class="chart-panel" aria-labelledby="plan-c"><h3 id="plan-c">进取型</h3><p class="axis left">双方收益率（按借款本金计）</p><svg id="chart-c" role="img" aria-label="双方收益率" viewBox="0 0 480 238"></svg><p class="axis">组合净回报率</p><div class="payout-points"></div></article>
@@ -37,7 +37,7 @@ const names=plans.map(p=>p.n.slice(0,-1));
 const rate=(p,x)=>p.f+p.s*Math.max(0,x-p.f);
 const retained=(p,x)=>x-rate(p,x);
 const intersection=p=>2*p.f*(1-p.s)/(1-2*p.s);
-const inp=document.querySelector('#scenario'),result=document.querySelector('#results'),sel=document.querySelector('#selected'),ns='http://www.w3.org/2000/svg',X=x=>47+(x+10)*410/30,Y=y=>18+(15-y)*185/35;
+const inp=document.querySelector('#scenario'),result=document.querySelector('#results'),sel=document.querySelector('#selected'),ns='http://www.w3.org/2000/svg',maxReturn=Number(inp.max), xTicks=Array.from({length:(maxReturn+10)/5+1},(_,i)=>-10+5*i), X=x=>47+(x+10)*410/(maxReturn+10),Y=y=>18+(25-y)*185/45;
 let surface;
 function draw(tag,a,t){const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(a))el.setAttribute(k,v);if(t!=null)el.textContent=t;surface.append(el);return el}
 const pct=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:2});const money=new Intl.NumberFormat('zh-CN',{style:'currency',currency:'CNY',maximumFractionDigits:2,minimumFractionDigits:0});
@@ -48,15 +48,15 @@ function tiePoints(){
   const a=plans[i],b=plans[j];
   const at=Number(((a.f*(1-a.s)-b.f*(1-b.s))/(b.s-a.s)).toFixed(9));
   return [at,i,j];
- }).filter(([at,i,j])=>at>=Math.max(plans[i].f,plans[j].f)&&at>=-10&&at<=20).sort((a,b)=>a[0]-b[0]);
+ }).filter(([at,i,j])=>at>=Math.max(plans[i].f,plans[j].f)&&at>=-10&&at<=maxReturn).sort((a,b)=>a[0]-b[0]);
 }
 function winners(fn){
- const edges=[-10,...ties.map(t=>t[0]),20], regions=[];
+ const edges=[-10,...ties.map(t=>t[0]),maxReturn], regions=[];
  for(let j=1;j<edges.length;j++){
   const a=edges[j-1],b=edges[j],winner=plans.reduce((best,p)=>fn(p,(a+b)/2)>fn(best,(a+b)/2)?p:best);
   if(regions.at(-1)?.p===winner)regions.at(-1).b=b;else regions.push({a,b,p:winner});
  }
- return regions.map(({a,b,p})=>({p,term:a===-10?'低于 '+fpc(b):b===20?'高于 '+fpc(a):fpc(a)+' 到 '+fpc(b)+' 之间'}));
+ return regions.map(({a,b,p})=>({p,term:a===-10?'低于 '+fpc(b):b===maxReturn?'高于 '+fpc(a):fpc(a)+' 到 '+fpc(b)+' 之间'}));
 }
 function notes(id,fn){
  const regions=winners(fn);
@@ -73,7 +73,7 @@ function changeMode(mode){
  for(const button of document.querySelectorAll('[data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
  document.querySelector('#mode-status').textContent='当前显示：'+modes[mode].label;
  for(const p of plans){
-  const cross=intersection(p), inRange=cross>=-10&&cross<=20;
+  const cross=intersection(p), inRange=cross>=-10&&cross<=maxReturn;
   document.querySelector('.card.'+p.k+' strong').textContent=fpc(p.f)+' 固定年息 ＋ '+fpc(100*p.s)+' 分成';
   const chart=document.querySelector('#chart-'+p.k);
   const breakdown='我的净收益打平：组合 '+fpc(p.f), equal='我和朋友收益率相同：组合 '+fpc(cross)+'（双方各 '+fpc(cross/2)+'）'+(inRange?'':'，超出图示范围');
@@ -82,7 +82,7 @@ function changeMode(mode){
  }
  const regions=notes('#overview-friend',rate);notes('#overview-own',retained);
  document.querySelector('#why-summary').textContent='在图示区间内，对朋友来说，'+regions.map(({p,term})=>term+'时，'+p.n+'最高').join('；')+'。切换档位的交点处，相邻两档持平。';
- document.querySelector('#plot').closest('section').querySelector('tbody').innerHTML=[-10,0,10,20].map(x=>'<tr><td>'+label(x)+'</td>'+plans.map(p=>'<td>'+fpc(rate(p,x))+'</td>').join('')+'</tr>').join('');
+ document.querySelector('#plot').closest('section').querySelector('tbody').innerHTML=[-10,0,10,20,maxReturn].map(x=>'<tr><td>'+label(x)+'</td>'+plans.map(p=>'<td>'+fpc(rate(p,x))+'</td>').join('')+'</tr>').join('');
  const p=plans[1];
  document.querySelector('#math-friend').textContent='先扣固定利息，有剩余才分。比如均衡型净赚 10%，借 ¥10,000，固定利息 '+amount(p.f)+'，把剩下的 '+amount(10-p.f)+' 按 '+fpc(100*p.s)+' 分给朋友（'+amount(rate(p,10)-p.f)+'），朋友合计拿 '+amount(rate(p,10))+'。亏损由借款人承担，仍按规则支付固定利息。';
  document.querySelector('#math-own').textContent='比如均衡型投资亏 10%，还要付 '+fpc(p.f)+' 的固定年息，你的净收益率就是 '+label(retained(p,-10))+'。两边的回报率相加恰好是组合净回报率。';
@@ -92,10 +92,10 @@ const label=x=>(x>0?'+':x<0?'−':'')+Math.abs(x)+'%';
 function overview(id,fn,x,lo,hi,ticks){
 const Z=y=>18+(hi-y)*185/(hi-lo);
 surface=document.querySelector(id);surface.replaceChildren();
-for(const y of ticks){draw('line',{x1:X(-10),x2:X(20),y1:Z(y),y2:Z(y),stroke:y===0?'#657d83':'#d7e3e5','stroke-dasharray':y===0?'3 4':''});draw('text',{x:40,y:Z(y)+5,'text-anchor':'end'},y+'%')}
-for(const v of [-10,-5,0,5,10,15,20])draw('text',{x:X(v),y:225,'text-anchor':'middle'},label(v));
+for(const y of ticks){draw('line',{x1:X(-10),x2:X(maxReturn),y1:Z(y),y2:Z(y),stroke:y===0?'#657d83':'#d7e3e5','stroke-dasharray':y===0?'3 4':''});draw('text',{x:40,y:Z(y)+5,'text-anchor':'end'},y+'%')}
+for(const v of xTicks)draw('text',{x:X(v),y:225,'text-anchor':'middle'},label(v));
 draw('line',{x1:X(x),x2:X(x),y1:Z(lo),y2:Z(hi),stroke:'#879da0','stroke-dasharray':'4 4'});
-for(const p of plans){draw('path',{d:'M'+X(-10)+','+Z(fn(p,-10))+' L'+X(p.f)+','+Z(fn(p,p.f))+' L'+X(20)+','+Z(fn(p,20)),fill:'none',stroke:p.c,'stroke-width':2.6,'stroke-dasharray':p.dash,'stroke-linecap':'round'});draw('circle',{cx:X(x),cy:Z(fn(p,x)),r:4.5,fill:p.c,stroke:'white','stroke-width':'1.2'});if(fn===retained)draw('circle',{cx:X(p.f),cy:Z(0),r:3.5,fill:'white',stroke:p.c,'stroke-width':'1.5'});}
+for(const p of plans){draw('path',{d:'M'+X(-10)+','+Z(fn(p,-10))+' L'+X(p.f)+','+Z(fn(p,p.f))+' L'+X(maxReturn)+','+Z(fn(p,maxReturn)),fill:'none',stroke:p.c,'stroke-width':2.6,'stroke-dasharray':p.dash,'stroke-linecap':'round'});draw('circle',{cx:X(x),cy:Z(fn(p,x)),r:4.5,fill:p.c,stroke:'white','stroke-width':'1.2'});if(fn===retained)draw('circle',{cx:X(p.f),cy:Z(0),r:3.5,fill:'white',stroke:p.c,'stroke-width':'1.5'});}
 for(const [k,[at,i,j]] of ties.entries()){
  const yy=Z(fn(plans[i],at)),xx=X(at);
  draw('circle',{cx:xx,cy:yy,r:4.2,fill:'white',stroke:'#7b4092','stroke-width':2,'data-tier-tie':at});
@@ -105,21 +105,21 @@ for(const [k,[at,i,j]] of ties.entries()){
 }
 }
 function paint(){let x=+inp.value;sel.textContent=label(x);inp.setAttribute('aria-valuetext',label(x));
-overview('#overview-friend',rate,x,0,12,[0,2,4,6,8,10,12]);
-overview('#overview-own',retained,x,-20,15,[-20,-15,-10,-5,0,5,10,15]);
-const H=X, shown=x>=-10&&x<=20;
+overview('#overview-friend',rate,x,0,16,[0,4,8,12,16]);
+overview('#overview-own',retained,x,-20,25,[-20,-15,-10,-5,0,5,10,15,20,25]);
+const H=X, shown=x>=-10&&x<=maxReturn;
 for(const p of plans){
 surface=document.querySelector('#chart-'+p.k);surface.replaceChildren();
-for(const y of [-20,-15,-10,-5,0,5,10,15]){draw('line',{x1:H(-10),x2:H(20),y1:Y(y),y2:Y(y),stroke:y===0?'#657d83':'#d7e3e5','stroke-dasharray':y===0?'3 4':''});draw('text',{x:40,y:Y(y)+5,'text-anchor':'end'},y+'%')}
-for(const v of [-10,-5,0,5,10,15,20])draw('text',{x:H(v),y:225,'text-anchor':'middle'},label(v));
-if(shown)draw('line',{x1:H(x),x2:H(x),y1:Y(-20),y2:Y(15),stroke:'#879da0','stroke-dasharray':'4 4'});
+for(const y of [-20,-15,-10,-5,0,5,10,15,20,25]){draw('line',{x1:H(-10),x2:H(maxReturn),y1:Y(y),y2:Y(y),stroke:y===0?'#657d83':'#d7e3e5','stroke-dasharray':y===0?'3 4':''});draw('text',{x:40,y:Y(y)+5,'text-anchor':'end'},y+'%')}
+for(const v of xTicks)draw('text',{x:H(v),y:225,'text-anchor':'middle'},label(v));
+if(shown)draw('line',{x1:H(x),x2:H(x),y1:Y(-20),y2:Y(25),stroke:'#879da0','stroke-dasharray':'4 4'});
 for(const [fn,color,dash] of [[rate,'#086b57',''],[retained,'#2359a9','7 4']]){
-draw('path',{d:'M'+H(-10)+','+Y(fn(p,-10))+' L'+H(p.f)+','+Y(fn(p,p.f))+' L'+H(20)+','+Y(fn(p,20)),fill:'none',stroke:color,'stroke-width':2.6,'stroke-dasharray':dash,'stroke-linecap':'round'});
+draw('path',{d:'M'+H(-10)+','+Y(fn(p,-10))+' L'+H(p.f)+','+Y(fn(p,p.f))+' L'+H(maxReturn)+','+Y(fn(p,maxReturn)),fill:'none',stroke:color,'stroke-width':2.6,'stroke-dasharray':dash,'stroke-linecap':'round'});
 if(shown)draw('circle',{cx:H(x),cy:Y(fn(p,x)),r:4.5,fill:color,stroke:'white','stroke-width':'1.2'});
 }
 draw('circle',{cx:H(p.f),cy:Y(0),r:3.5,fill:'white',stroke:'#2359a9','stroke-width':'1.5'});
 const cross=intersection(p), cx=H(cross),cy=Y(cross/2),r=5;
-if(cross>=-10&&cross<=20)draw('path',{d:`M${cx} ${cy-r} L${cx+r} ${cy} L${cx} ${cy+r} L${cx-r} ${cy} Z`,fill:'#7b4092',stroke:'white','stroke-width':1.1,'data-marker':'intersection'});
+if(cross>=-10&&cross<=maxReturn)draw('path',{d:`M${cx} ${cy-r} L${cx+r} ${cy} L${cx} ${cy+r} L${cx-r} ${cy} Z`,fill:'#7b4092',stroke:'white','stroke-width':1.1,'data-marker':'intersection'});
 
 }
 const signed=r=>(r>0?'+':'')+pct.format(r)+'%';
